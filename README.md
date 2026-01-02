@@ -1,5 +1,7 @@
 # PDF to Podcast
 
+> **Note:** This project is forked from [knowsuchagency/pdf-to-podcast](https://github.com/knowsuchagency/pdf-to-podcast). 
+
 ## Overview
 
 This project provides a tool to convert any PDF document into a podcast episode! Using Google's Gemini for dialogue generation and OpenAI's text-to-speech models, this tool processes the content of a PDF, generates a natural dialogue suitable for an audio podcast, and outputs it as an MP3 file.
@@ -17,8 +19,8 @@ To set up the project, follow these steps:
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/knowsuchagency/pdf-to-podcast.git
-   cd pdf-to-podcast
+   git clone https://github.com/eeastman/pdf-briefing-podcast.git
+   cd pdf-briefing-podcast
    ```
 
 2. **Install dependencies:**
